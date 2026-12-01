@@ -1,0 +1,10 @@
+# Local calendar caches and credentials must never be committed
+.zcode/
+*.ics
+.env
+.env.*
+
+# Python / OS artifacts
+__pycache__/
+*.pyc
+.DS_Store
